@@ -1,1 +1,6 @@
-Welcome to the emanor.ma wiki!
+Welcome to the pinplan_ios wiki!
+
+Разделы:
+* [Общие сведения](Общие-сведения)
+* [Регистрация](Регистрация)
+
