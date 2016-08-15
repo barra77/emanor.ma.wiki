@@ -1,4 +1,4 @@
-Welcome to the pinplan_ios wiki!
+Welcome to the MeetingAt wiki!
 
 Разделы:
 * [Общие сведения](Общие-сведения)
