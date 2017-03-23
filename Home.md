@@ -1,2 +1,1 @@
-Welcome to the emanor.ma wiki!
-Проверка 123
+[Roopr Home](https://github.com/barra77/emanor.ma/wiki/Roopr-Home)
