@@ -1,4 +1,4 @@
-<img src="https://roopr.com/img/logo.svg" width="350"> 
+<img src="https://roopr.com/img/logo.svg" width="250"> 
 
 Разделы: 
 * [Общие сведения](Общие-сведения)
