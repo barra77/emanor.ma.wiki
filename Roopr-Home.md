@@ -1,5 +1,6 @@
-![](https://web.dev.meetingat.com/img/logo.svg)
-Разделы:
+<img src="https://roopr.com/img/logo.svg" width="350"> 
+
+Разделы: 
 * [Общие сведения](Общие-сведения)
 * Регистрация, авторизация
    * [Регистрация](Регистрация)
